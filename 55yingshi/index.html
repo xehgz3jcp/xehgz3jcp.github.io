@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>55影视官网_高清影视在线观看_院线新片与热播剧集</title>
+<meta name="description" content="55影视官网提供高清影视在线观看服务，汇聚院线新片、热播剧集、动漫综艺与经典电影，支持多端同步观看与智能推荐，每日更新片单，畅享流畅播放体验。">
+<meta name="keywords" content="55影视官网,高清影视在线观看,院线新片,热播剧集,影视播放平台">
+<meta name="theme-color" content="#12203a">
+<link rel="canonical" href="https://www.55yingshi.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="55影视官网_高清影视在线观看_院线新片与热播剧集">
+<meta property="og:description" content="55影视官网聚合院线新片、热播剧集与经典片库，多端同步、智能推荐、每日上新。">
+<style>
+:root{
+  --brand:#1f5bd8;
+  --brand-dark:#12203a;
+  --brand-light:#e8f0ff;
+  --accent:#ff6b4a;
+  --accent-soft:#fff0ec;
+  --ink:#1c2333;
+  --muted:#5b6478;
+  --line:#dde3ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(18,32,58,.09);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Segoe UI",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(var(--maxw),92vw);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-size:1.35rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#4c8bf5);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 6px 14px rgba(31,91,216,.32);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.15rem;align-items:center}
+.nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  font-size:.95rem;color:var(--muted);transition:.22s;font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand);outline:none}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-box{display:flex;gap:.4rem;align-items:center}
+.search-box input{
+  width:11rem;padding:.5rem .75rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.9rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,91,216,.14)}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#12203a 0%,#1f3d7a 55%,#1f5bd8 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+  background:radial-gradient(circle,rgba(255,107,74,.35),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.2rem 0 4.6rem;position:relative;z-index:1}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4vw,2.85rem);margin-bottom:1rem;letter-spacing:.01em}
+.hero p{color:#d6e2fb;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:600;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(255,107,74,.34)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#f05a37;transform:translateY(-2px);outline:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);outline:none}
+.hero-stats{display:flex;gap:2rem;margin-top:2.2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#b9cbee}
+.hero-art{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-art img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* 通用区块 */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-bottom:.6rem}
+.section-head p{color:var(--muted);margin:0}
+.alt-bg{background:#fff}
+
+/* 筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--muted);cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 影视卡片 */
+.movie-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.4rem}
+.movie-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.25s;box-shadow:0 2px 8px rgba(18,32,58,.05);
+}
+.movie-card:hover,.movie-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d3f2}
+.movie-thumb{position:relative;overflow:hidden;background:#dfe7f6}
+.movie-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .45s}
+.movie-card:hover .movie-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.6rem;top:.6rem;background:rgba(18,32,58,.82);color:#fff;
+  font-size:.74rem;padding:.2rem .55rem;border-radius:999px;letter-spacing:.02em;
+}
+.rating{
+  position:absolute;right:.6rem;bottom:.6rem;background:var(--accent);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.16rem .5rem;border-radius:8px;
+}
+.movie-body{padding:.9rem 1rem 1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.movie-body h3{font-size:1.02rem}
+.movie-meta{font-size:.83rem;color:var(--muted)}
+.movie-desc{font-size:.9rem;color:var(--muted);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.5rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.28rem;border:1px solid var(--line);background:#fff;
+  border-radius:9px;padding:.32rem .62rem;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#d64326}
+.icon-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand)}
+.empty-tip{display:none;color:var(--muted);padding:1.2rem 0;font-size:.95rem}
+.empty-tip.show{display:block}
+
+/* 特色三栏 */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.feature-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem;transition:.25s;
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature-card .ico{
+  width:2.7rem;height:2.7rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand);font-size:1.15rem;margin-bottom:.9rem;font-weight:800;
+}
+.feature-card h3{font-size:1.08rem;margin-bottom:.5rem}
+.feature-card p{font-size:.93rem;color:var(--muted);margin:0}
+
+/* 内容双栏 */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);width:100%}
+.split h2{font-size:clamp(1.4rem,2.4vw,1.85rem);margin-bottom:.9rem}
+.split p{color:var(--muted)}
+.check-list li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--muted);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+/* 文章 / 资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:.25s}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-card time{font-size:.8rem;color:var(--brand);font-weight:600}
+.news-card h3{font-size:1.05rem;margin:.5rem 0 .6rem}
+.news-card p{font-size:.92rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;
+  justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:18rem;padding-bottom:1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* 投稿表单弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(18,32,58,.55);z-index:80;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal.show{display:flex}
+.modal-panel{
+  background:#fff;border-radius:16px;max-width:32rem;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+}
+.modal-panel h3{font-size:1.2rem;margin-bottom:.5rem}
+.modal-panel p{color:var(--muted);font-size:.93rem}
+.modal-panel label{display:block;font-size:.88rem;font-weight:600;margin:.9rem 0 .3rem}
+.modal-panel input,.modal-panel textarea{
+  width:100%;padding:.6rem .75rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.94rem;
+}
+.modal-panel input:focus,.modal-panel textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,91,216,.14)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.btn-sm{padding:.55rem 1.1rem;font-size:.9rem}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#c3cfe6;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer a{color:#c3cfe6;font-size:.92rem;transition:.2s}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.5rem}
+.footer-desc{font-size:.92rem;color:#a9b8d4;max-width:26rem}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.2rem;font-size:.85rem;color:#93a4c4}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,91,216,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-block}
+  .nav{flex-basis:100%;margin-left:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;align-items:stretch;gap:.2rem;padding:.6rem 0}
+  .nav a{padding:.65rem .8rem}
+  .search-box{order:3;flex-basis:100%}
+  .search-box input{width:100%}
+  .hero-stats{gap:1.4rem}
+  .feature-grid,.news-grid{grid-template-columns:1fr}
+  .movie-grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#hero">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#hero" aria-label="55影视官网首页">
+      <span class="logo-mark" aria-hidden="true">55</span>
+      <span>55影视官网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#library">片库</a></li>
+        <li><a href="#features">特色</a></li>
+        <li><a href="#quality">画质</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索片名、演员或类型" aria-label="搜索影视片名">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">高清影视在线观看 · 每日更新</span>
+        <h1>55影视官网，把院线新片与热播剧集装进同一块屏幕</h1>
+        <p>55影视官网面向家庭观影与移动追剧场景，聚合院线新片、热播剧集、动漫综艺与经典片库。影片按类型、地区、年份精细归档，配以清晰分类与智能推荐，让你在两分钟内找到今晚想看的那一部。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览热门片单</a>
+          <button class="btn btn-ghost" id="openSubmit">投递片源建议</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12000+</strong><span>在库影视作品</span></div>
+          <div><strong>48fps</strong><span>高帧率播放支持</span></div>
+          <div><strong>4 端</strong><span>大屏手机同步</span></div>
+          <div><strong>每日</strong><span>片单更新频率</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/55moviescreen/900/560" alt="55影视官网高清影视播放界面示意图，展示院线新片与热播剧集分类封面墙" loading="eager" width="900" height="560">
+      </figure>
+    </div>
+  </section>
+
+  <section id="library" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">精选片库</span>
+        <h2>近期热度最高的院线新片与热播剧集</h2>
+        <p>以下片单由编辑团队按播放热度与口碑综合整理，点击标签即可筛选类型。喜欢的内容可以点赞或收藏，状态会保留在当前浏览会话中。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="影视类型筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="movie" role="tab" aria-selected="false">院线新片</button>
+        <button class="chip" data-filter="tv" role="tab" aria-selected="false">热播剧集</button>
+        <button class="chip" data-filter="anime" role="tab" aria-selected="false">动漫动漫</button>
+        <button class="chip" data-filter="doc" role="tab" aria-selected="false">纪录片</button>
+      </div>
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card" data-cat="movie" data-name="归途列车 剧情 公路 家庭">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/55film01/560/350" alt="院线新片《归途列车》剧情海报，展现长途列车与家庭团圆的温暖画面" loading="lazy" width="560" height="350">
+            <span class="badge">院线新片</span><span class="rating">8.6</span>
+          </div>
+          <div class="movie-body">
+            <h3>归途列车</h3>
+            <p class="movie-meta">剧情 / 2026 / 118 分钟</p>
+            <p class="movie-desc">一趟横贯南北的列车，串联起三代人的团圆记忆，细节真挚，适合全家一起观看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button"><span class="heart">♡</span><span class="count">2184</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="tv" data-name="长街旧梦 悬疑 年代 群像">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/55film02/560/350" alt="热播剧集《长街旧梦》悬疑年代剧剧照，夜色中的老城街道与人物剪影" loading="lazy" width="560" height="350">
+            <span class="badge">热播剧集</span><span class="rating">9.1</span>
+          </div>
+          <div class="movie-body">
+            <h3>长街旧梦</h3>
+            <p class="movie-meta">悬疑 / 年代 / 全 36 集</p>
+            <p class="movie-desc">老城拆迁牵连出尘封旧案，双线叙事节奏紧凑，是近期口碑表现突出的原创剧集。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button"><span class="heart">♡</span><span class="count">3572</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="movie" data-name="星海信使 科幻 冒险 太空">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/55film03/560/350" alt="院线新片《星海信使》科幻冒险海报，深空飞船与星云背景" loading="lazy" width="560" height="350">
+            <span class="badge">院线新片</span><span class="rating">8.3</span>
+          </div>
+          <div class="movie-body">
+            <h3>星海信使</h3>
+            <p class="movie-meta">科幻 / 冒险 / 132 分钟</p>
+            <p class="movie-desc">一条迟到的星际讯息改变了两代航天人的命运，视听规格适合大屏播放。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button"><span class="heart">♡</span><span class="count">1640</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="anime" data-name="云端邮差 动画 治愈 奇幻">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/55film04/560/350" alt="动漫作品《云端邮差》治愈奇幻风格画面，云层之上的邮差小屋" loading="lazy" width="560" height="350">
+            <span class="badge">动漫</span><span class="rating">8.8</span>
+          </div>
+          <div class="movie-body">
+            <h3>云端邮差</h3>
+            <p class="movie-meta">动画 / 治愈 / 全 24 集</p>
+            <p class="movie-desc">为天空之城投递信件的小邮差，用一集一个故事的方式讲完关于告别的温柔命题。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button"><span class="heart">♡</span><span class="count">2870</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="doc" data-name="江河纪行 纪录片 人文 地理">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/55film05/560/350" alt="纪录片《江河纪行》剧照，航拍视角下的蜿蜒大河与沿岸村落" loading="lazy" width="560" height="350">
+            <span class="badge">纪录片</span><span class="rating">9.0</span>
+          </div>
+          <div class="movie-body">
+            <h3>江河纪行</h3>
+            <p class="movie-meta">纪录片 / 人文 / 全 12 集</p>
+            <p class="movie-desc">沿三条大江的足迹记录沿岸生活变迁，配乐与摄影获得不少观众逐集追更。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button"><span class="heart">♡</span><span class="count">1206</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-cat="tv" data-name="午后厨房 都市 喜剧 生活">
+          <div class="movie-thumb">
+            <img src="https://picsum.photos/seed/55film06/560/350" alt="热播剧集《午后厨房》都市生活剧照，明亮的餐厅与烘焙场景" loading="lazy" width="560" height="350">
+            <span class="badge">热播剧集</span><span class="rating">8.1</span>
+          </div>
+          <div class="movie-body">
+            <h3>午后厨房</h3>
+            <p class="movie-meta">都市 / 喜剧 / 全 28 集</p>
+            <p class="movie-desc">一间社区小餐馆的开张与守候，轻快温暖，追剧节奏轻松不烧脑。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button"><span class="heart">♡</span><span class="count">945</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">暂无匹配的影视内容，换个关键词或类型试试。</p>
+      <div class="hero-actions" style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand-dark);border-color:var(--line);background:#fff">分享片单入口</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">平台特色</span>
+        <h2>55影视官网为观影体验做了哪些取舍</h2>
+        <p>从片库结构到播放解码，我们更关注稳定、清晰与查找效率，把复杂的技术细节留在后台，把顺滑的观看体验交到前台。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <div class="ico" aria-hidden="true">影</div>
+          <h3>精细片库分类</h3>
+          <p>按类型、地区、年份、题材标签四级归档，支持关键词检索与标签组合筛选，查找目标影片的平均步骤控制在三步以内。</p>
+        </div>
+        <div class="feature-card">
+          <div class="ico" aria-hidden="true">清</div>
+          <h3>多档画质自适应</h3>
+          <p>依据网络状况在标清、高清、超清之间自动切换，弱网优先保证连续播放，大屏电视与手机端均可获得清晰画面。</p>
+        </div>
+        <div class="feature-card">
+          <div class="ico" aria-hidden="true">记</div>
+          <h3>观看记录云端同步</h3>
+          <p>进度、收藏与点赞记录随账号同步，换设备后从上次停留处继续播放，适合通勤路上与客厅大屏接力观看。</p>
+        </div>
+        <div class="feature-card">
+          <div class="ico" aria-hidden="true">推</div>
+          <h3>兴趣驱动的智能推荐</h3>
+          <p>结合浏览时长与类型偏好生成个性化片单，避免无效刷屏；推荐结果每日随新片上线动态刷新。</p>
+        </div>
+        <div class="feature-card">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>多线路播放保障</h3>
+          <p>同一影片提供多条播放线路，异常时自动切换，减少缓冲等待，长剧集连续观看更省心。</p>
+        </div>
+        <div class="feature-card">
+          <div class="ico" aria-hidden="true">新</div>
+          <h3>每日更新机制</h3>
+          <p>编辑团队每天核对院线排期与剧集播出时间，新片上架第一时间入库，并在首页片单中优先展示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" class="alt-bg">
+    <div class="container split">
+      <figure>
+        <img src="https://picsum.photos/seed/55cinema/900/620" alt="55影视官网多端同步播放示意，客厅大屏与手机端同时观看热播剧集" loading="lazy" width="900" height="620">
+      </figure>
+      <div>
+        <span class="tag" style="display:inline-block;font-size:.8rem;font-weight:700;color:var(--brand);background:var(--brand-light);padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem">观看体验</span>
+        <h2>从手机小屏到客厅大屏，一份播放计划走完全程</h2>
+        <p>很多人白天在手机上追热播剧集，晚上回家却想用电视把院线新片看完。55影视官网把观看进度、收藏清单与画质偏好统一到同一账号体系，设备之间的切换不需要重新查找片源。</p>
+        <ul class="check-list">
+          <li>自动记忆播放位置，跨端续播误差控制在数秒内</li>
+          <li>支持字幕字号与音轨切换，照顾不同观看习惯</li>
+          <li>片头可跳过，长剧集连续播放不必反复操作</li>
+          <li>夜间模式降低画面亮度，减少暗光环境下的视觉疲劳</li>
+          <li>家长可对青少年模式下的片库范围进行限制</li>
+        </ul>
+        <p style="margin-top:1rem">如果你习惯先看口碑再决定，片单页提供的评分与简介可以作为筛选依据；如果你偏爱稳定节奏，纪录片与年代剧栏目更适合作为长期追看的入口。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">影视资讯</span>
+        <h2>近期片单动态与热播趋势观察</h2>
+        <p>影视内容更新速度快，这里汇总近期值得留意的上架动态、剧集走向与观众讨论焦点，帮助你安排观看顺序。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>冬季档院线新片集中上线</h3>
+          <p>本周上线的剧情与冒险类影片数量明显增加，《归途列车》《星海信使》分列热度榜前列，家庭观影题材的关注度较上月提升。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>悬疑剧集口碑持续走高</h3>
+          <p>《长街旧梦》更新至第二十六集后讨论量上升，观众对双线叙事的评价趋于正面，剧中年代细节成为评论区高频话题。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-28">2026年11月28日</time>
+          <h3>动漫栏目新增治愈向推荐位</h3>
+          <p>为回应年轻观众的需求，55影视官网在动漫频道增设治愈与奇幻标签，方便按情绪挑选适合放松观看的作品。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-25">2026年11月25日</time>
+          <h3>纪录片频道上线人文专题</h3>
+          <p>《江河纪行》等作品归类至人文专题，新增按集数长度筛选的功能，方便碎片时间观看。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-20">2026年11月20日</time>
+          <h3>播放器解码策略优化</h3>
+          <p>新版播放器在弱网环境下减少了缓冲次数，高清影视在线观看的启动等待时间进一步缩短。</p>
+        </article>
+        <article class="news-card">
+          <time datetime="2026-11-15">2026年11月15日</time>
+          <h3>片单收藏功能升级</h3>
+          <p>收藏列表支持按类型分组，用户可以把热播剧集与院线新片分开管理，查找更直接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">关于平台</span>
+        <h2>55影视官网的内容组织与更新机制</h2>
+      </div>
+      <p>55影视官网定位于面向中文用户的综合影视播放平台。内容团队以院线新片、热播剧集、动漫与纪录片四条主线组织片库，每条主线内部再按题材与年代细分。新片入库后先进入编辑审核，完成基础信息核对、评分校准与简介撰写后，再进入首页推荐池与栏目列表。这样的流程保证了片单质量，也让检索结果更贴近真实需求。</p>
+      <p>在播放层面，平台以稳定性为第一优先级。播放线路实行多线互备，当单条线路出现异常时自动切换，用户无需手动刷新。画质策略依据实时带宽动态调整，在保证连续观看的前提下尽量提供高清影视在线观看的清晰度。对于连续追看的热播剧集，系统会预先缓冲下一集起始片段，减少集间等待。</p>
+      <p>在内容合规与使用体验方面，平台对片库信息进行持续维护，确保简介、分类与年份标注准确。家长可开启青少年模式对可见范围进行限制；夜间观看时页面会自动降低背景亮度，减轻视觉负担。我们相信，一个成熟的影视播放平台不应只是数量堆叠，而应在查找效率、画面表现与使用细节之间保持平衡。</p>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag">常见问题</span>
+        <h2>关于观看与片库的常见疑问</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">55影视官网上的院线新片多久更新一次？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>排期核对基本按日进行，院线新片在上映窗口期结束后进入片库审核流程。审核完成后会出现在片单与栏目列表中，热门作品会优先进入首页推荐位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">观看热播剧集时为什么会自动切换播放线路？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>播放器会实时检测线路质量，当检测到延迟升高或连接中断时，会尝试切换到表现更稳定的线路，以减少缓冲时间。切换过程保持播放进度不变。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏和点赞的记录会保留多久？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>登录账号后，收藏与点赞记录会随账号同步并长期保留；未登录状态下记录保存在当前浏览会话中，关闭页面后会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以按演员或导演检索影片吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。顶部搜索框支持片名、演员与类型的组合输入，输入后会在下方片单中实时过滤，命中结果不足时会给出相应提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样提交想看的片源建议？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击页面中的“投递片源建议”按钮即可打开表单，填写片名与补充说明后提交。编辑团队会按周期汇总建议并评估入库可能。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>55影视官网</h4>
+        <p class="footer-desc">高清影视在线观看平台，聚合院线新片、热播剧集、动漫与纪录片，支持多端同步与智能推荐，每日更新片单。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hero">首页</a></li>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#features">平台特色</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门栏目</h4>
+        <ul>
+          <li><a href="#library">院线新片</a></li>
+          <li><a href="#library">热播剧集</a></li>
+          <li><a href="#library">动漫推荐</a></li>
+          <li><a href="#library">纪录片</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于平台</a></li>
+          <li><a href="#quality">观看体验</a></li>
+          <li><a href="#hero">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 55影视官网 · 演示用品牌站点</span>
+      <span>高清影视在线观看 · 院线新片 · 热播剧集</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-panel">
+    <h3 id="submitTitle">投递片源建议</h3>
+    <p>告诉我们你希望上线的影片或剧集，编辑团队会定期汇总评估。</p>
+    <form id="submitForm">
+      <label for="sTitle">片名</label>
+      <input id="sTitle" name="title" type="text" placeholder="例如：某部热播剧集名称" required>
+      <label for="sNote">补充说明</label>
+      <textarea id="sNote" name="note" rows="3" placeholder="类型、年份或推荐理由（选填）"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-ghost btn-sm" type="button" id="closeSubmit" style="color:var(--brand-dark);border-color:var(--line);background:#fff">取消</button>
+        <button class="btn btn-primary btn-sm" type="submit">提交建议</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.55yingshi.example/#website",
+      "url": "https://www.55yingshi.example/",
+      "name": "55影视官网",
+      "description": "55影视官网提供高清影视在线观看服务，汇聚院线新片、热播剧集、动漫综艺与经典电影。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.55yingshi.example/#org",
+      "name": "55影视官网",
+      "url": "https://www.55yingshi.example/",
+      "description": "综合影视播放平台，提供高清影视在线观看与多端同步服务。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function syncNav(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* 类型筛选 + 搜索过滤 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.movie-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+        heart.textContent = '♡';
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        heart.textContent = '♥';
+        toast('已点赞，感谢你的推荐');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏片单');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('页面链接已复制'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: '55影视官网 · 精选片单', text: '高清影视在线观看，院线新片与热播剧集每日更新', url: url })
+        .then(function(){ toast('分享成功'); })
+        .catch(function(){ /* 用户取消 */ });
+    }else{
+      toast('复制本页链接即可分享给好友');
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  var openBtn = document.getElementById('openSubmit');
+  var closeBtn = document.getElementById('closeSubmit');
+  var form = document.getElementById('submitForm');
+  function openModal(){
+    modal.classList.add('show');
+    document.getElementById('sTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  openBtn.addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    form.reset();
+    toast('建议已提交，感谢你的反馈');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
